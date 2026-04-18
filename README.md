@@ -2,6 +2,10 @@
 
 This project builds a binary classifier to predict the 7-day direction of the US High Yield credit spread. Using macroeconomic and market features, a Random Forest model is trained on daily data from 2010 to 2026 and evaluated against a naive baseline across multiple market regimes.
 
+<br>
+
+<img width="1287" height="490" alt="output" src="https://github.com/user-attachments/assets/272bf6d7-12ab-4c3c-9e4e-023b4e51282f" />
+
 ## Analysis Structure
 
 The analysis is organized around nine sections:
